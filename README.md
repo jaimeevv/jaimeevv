@@ -62,7 +62,7 @@
 | --- | --- |
 | **Dual-Mode Computer Vision Targeting Robot** | Tracked mobile robot with autonomous OpenCV-based target recognition that triggers a launcher mechanism, plus a manual mode driven by a custom-built controller (bespoke PCB and CAD enclosure). Integrated differential drive, motor drivers, power distribution and control electronics into a working platform. |
 | **FPGA Breakout Game** | Breakout game on a Basys 3 Artix-7 FPGA in VHDL and Vivado: VGA output, game logic, collision detection and real-time interaction implemented entirely in hardware. |
-| **Embedded Simon Says Game** | Simon Says memory game on an MSP430 microcontroller with BoosterPack MKII: timers, GPIO, LEDs and button input programmed in C with Code Composer Studio. |
+| **[Embedded Simon Says Game](https://github.com/jaimeevv/simon-says-msp430)** | Simon Says memory game on an MSP430G2553 with the Educational BoosterPack MkII: FSM game flow, LFSR randomness, PWM audio, ADC joystick and a colour-blind mode, programmed in C with Code Composer Studio. |
 
 ## 📊 GitHub stats
 
