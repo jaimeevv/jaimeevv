@@ -1,9 +1,9 @@
-<h1 align="center">Hola, soy Jaime Esparragoso Vides 👋</h1>
+<h1 align="center">Hi, I'm Jaime Esparragoso Vides 👋</h1>
 
 <p align="center">
-  Estudiante de <b>Ingeniería Electrónica, Robótica y Mecatrónica</b> en la Universidad de Sevilla ·
-  Miembro del departamento de electrónica de <b>ARUS Andalucía Racing Team</b> (Formula Student) ·
-  Exchange en <b>Virginia Tech</b> (otoño 2026)
+  <b>Electronic, Robotics and Mechatronics Engineering</b> student at the University of Seville ·
+  Electronics Department member at <b>ARUS Andalucía Racing Team</b> (Formula Student) ·
+  Exchange student at <b>Virginia Tech</b> (Fall 2026)
 </p>
 
 <p align="center">
@@ -13,25 +13,24 @@
 
 ---
 
-## 🎓 Sobre mí
+## 🎓 About me
 
-- 🏫 **B.Sc. en Ingeniería Electrónica, Robótica y Mecatrónica** — Universidad de Sevilla (E.T.S.I.), Sept. 2023 – Jun. 2027
-- 📊 Nota media **8,16 / 10** con 2 Matrículas de Honor (Álgebra · Estructura de Computadores)
-- 🌍 **Exchange Program** en *Virginia Polytechnic Institute and State University* (Blacksburg, VA), Ago. – Dic. 2026
+- 🏫 **B.Sc. in Electronic, Robotics and Mechatronics Engineering** — University of Seville (E.T.S.I.), Sept. 2023 – June 2027
+- 🌍 **Exchange Program** at *Virginia Polytechnic Institute and State University* (Blacksburg, VA), Aug. – Dec. 2026
   — Computer Vision · Construction Robotics & Automation · Embedded Systems · AI and Engineering Applications
-- 🏎️ Departamento de Electrónica en **ARUS Andalucía Racing Team** — coche de Formula Student eléctrico, driverless, monocasco y 4WD
-- 🌐 Idiomas: Español (nativo) · Inglés (C2) · Francés (B1) · Alemán (A1)
+- 🏎️ Electronics Department at **ARUS Andalucía Racing Team** — electric, driverless, monocoque, four-wheel-drive Formula Student car
+- 🌐 Languages: Spanish (native) · English (C2) · French (B1) · German (A1)
 
-## 🔧 Áreas de trabajo
+## 🔧 What I work on
 
-- **Electrónica y PCB** — diseño de layouts y sistemas para el vehículo de competición
-- **Sistemas embebidos** — microcontroladores STM32, MSP430 y Texas Instruments
-- **FPGAs / HDL** — diseño y síntesis en VHDL
-- **Robótica y visión por computador** — OpenCV, control diferencial, actuadores
-- **Automatización industrial** — PLCs, CoDeSys, EcoStruxure Automation Expert
-- **Simulación y CAD** — MATLAB/Simulink, LTspice, CATIA V5, FreeCAD, Fusion 360
+- **Electronics & PCB design** — board layouts and subsystems for the race car
+- **Embedded systems** — STM32, MSP430 and Texas Instruments microcontrollers
+- **FPGAs / HDL** — design and synthesis in VHDL
+- **Robotics & computer vision** — OpenCV, differential drive, actuators
+- **Industrial automation** — PLCs, CoDeSys, EcoStruxure Automation Expert
+- **Simulation & CAD** — MATLAB/Simulink, LTspice, CATIA V5, FreeCAD, Fusion 360
 
-## 🛠️ Tecnologías y herramientas
+## 🛠️ Technologies & tools
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -57,25 +56,21 @@
 ![Fusion 360](https://img.shields.io/badge/Fusion%20360-F58535?style=flat-square&logo=autodesk&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
-## 🚀 Proyectos destacados
+## 🚀 Featured projects
 
-| Proyecto | Descripción |
+| Project | Description |
 | --- | --- |
-| **Dual-Mode Computer Vision Targeting Robot** | Robot móvil con orugas: reconocimiento autónomo de objetivos con OpenCV que activa un mecanismo lanzador, más un modo de control manual con mando propio (PCB y carcasa CAD diseñados a medida). Integración de tracción diferencial, drivers de motor, distribución de potencia y electrónica de control. |
-| **FPGA Breakout Game** | Juego Breakout sobre FPGA Basys 3 Artix-7 en VHDL y Vivado: salida VGA, lógica de juego, detección de colisiones e interacción en tiempo real, todo en hardware. |
-| **Embedded Simon Says Game** | Juego de memoria Simon Says con microcontrolador MSP430 y BoosterPack MKII: timers, GPIO, LEDs y botones programados en C con Code Composer Studio. |
+| **Dual-Mode Computer Vision Targeting Robot** | Tracked mobile robot with autonomous OpenCV-based target recognition that triggers a launcher mechanism, plus a manual mode driven by a custom-built controller (bespoke PCB and CAD enclosure). Integrated differential drive, motor drivers, power distribution and control electronics into a working platform. |
+| **FPGA Breakout Game** | Breakout game on a Basys 3 Artix-7 FPGA in VHDL and Vivado: VGA output, game logic, collision detection and real-time interaction implemented entirely in hardware. |
+| **Embedded Simon Says Game** | Simon Says memory game on an MSP430 microcontroller with BoosterPack MKII: timers, GPIO, LEDs and button input programmed in C with Code Composer Studio. |
 
-## 📊 Estadísticas de GitHub
+## 📊 GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=jaimeevv&show_icons=true&theme=default&hide_border=true" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaimeevv&layout=compact&theme=default&hide_border=true" alt="Top languages">
 </p>
 
-## 🎯 Intereses
+## 🎯 Interests
 
-Robótica · Bolsa e inversión · Música · Gimnasio · Escalada · Tenis (federado 2017–2020) · Ajedrez
-
----
-
-<p align="center"><i>Actualizado según mi CV — Ago. 2026</i></p>
+Robotics · Stock market & investing · Music · Gym · Climbing · Tennis (federated 2017–2020) · Chess
