@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="mailto:jaime.esparragoso@gmail.com"><img src="https://img.shields.io/badge/Email-jaime.esparragoso%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Jaime%20Esparragoso-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="www.linkedin.com/in/jaimeev"><img src="https://img.shields.io/badge/LinkedIn-Jaime%20Esparragoso-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
