@@ -62,7 +62,6 @@
 ![CoDeSys](https://img.shields.io/badge/CoDeSys-000000?style=flat-square)
 ![ITS PLC Professional Edition](https://img.shields.io/badge/ITS%20PLC%20Professional%20Edition-8A8D8F?style=flat-square)
 ![EcoStruxure](https://img.shields.io/badge/EcoStruxure%20Automation%20Expert-3DCD58?style=flat-square&logo=schneiderelectric&logoColor=white)
-![EPANET](https://img.shields.io/badge/EPANET-1E90FF?style=flat-square)
 ![CATIA V5](https://img.shields.io/badge/CATIA%20V5-005386?style=flat-square&logo=dassaultsystemes&logoColor=white)
 ![FreeCAD](https://img.shields.io/badge/FreeCAD-729FCF?style=flat-square&logo=freecad&logoColor=white)
 ![Fusion 360](https://img.shields.io/badge/Fusion%20360-F58535?style=flat-square&logo=autodesk&logoColor=white)
